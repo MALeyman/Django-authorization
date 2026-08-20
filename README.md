@@ -4,6 +4,6 @@
 
 | Название                   | Описание                       | Ссылка                           |
 |----------------------------|--------------------------------|----------------------------------------------|
-| AuthManager   |   Авторизация. Управление доступом и разграничение прав (Django)  | [GitHub](https://github.com/MALeyman/1_django/tree/main/DjangoManagerAuth)  |  
+| AuthManager   |   Авторизация. Управление доступом и разграничение прав (Django)  | [GitHub](https://github.com/MALeyman/Django-authorization/tree/main/DjangoManagerAuth)  |  
 
 ---------------------------
