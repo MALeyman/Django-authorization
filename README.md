@@ -85,47 +85,47 @@ project/
   
      - Кнопки не доступны:
    
-    <img width="350" height="550" alt="image" src="https://github.com/user-attachments/assets/b01e8925-7405-4da3-8275-b0d5f162851a" />
+    <img width="500" height="550" alt="image" src="https://github.com/user-attachments/assets/b01e8925-7405-4da3-8275-b0d5f162851a" />
     
      - Для демонстрации ошибок присутствуют активные кнопки:
    
-    <img width="350" height="550" alt="image" src="https://github.com/user-attachments/assets/0333e00f-9023-4b80-b3a6-452464865ee2" />
+    <img width="500" height="550" alt="image" src="https://github.com/user-attachments/assets/0333e00f-9023-4b80-b3a6-452464865ee2" />
     
      - Авторизация:
  
-    <img width="350" height="331" alt="image" src="https://github.com/user-attachments/assets/c16382bd-3a67-4621-9abe-38ae4e7d69d9" />  
+    <img width="500" height="331" alt="image" src="https://github.com/user-attachments/assets/c16382bd-3a67-4621-9abe-38ae4e7d69d9" />  
 
-    <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/1698c8f8-543a-4cd3-a72b-ad2fc5256693" />  
+    <img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/1698c8f8-543a-4cd3-a72b-ad2fc5256693" />  
 
 
      - Ошибка при попытке доступа не авторизованным пользователям:
 
-     <img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/2b09e5ad-9c94-4fbe-b8e4-bdf00cf44796" />  
+     <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/2b09e5ad-9c94-4fbe-b8e4-bdf00cf44796" />  
 
 
 - Любой пользователь может редактировать свой профиль:
 
 
-<img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/f7ab448e-bd9b-48b1-8b86-26f36c9f216b" /> 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/f7ab448e-bd9b-48b1-8b86-26f36c9f216b" /> 
  
 
 - Ошибка при попытке доступа к неразрешённому ресурсу:
 
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/9dd70f07-98a9-4d05-86f9-7a9940ac5d78" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/9dd70f07-98a9-4d05-86f9-7a9940ac5d78" />
 
 
  - Удаление:
 
-<img width="350" height="370" alt="image" src="https://github.com/user-attachments/assets/857796a9-6aec-4e49-8d39-0ba74dcd76e4" />
+<img width="500" height="370" alt="image" src="https://github.com/user-attachments/assets/857796a9-6aec-4e49-8d39-0ba74dcd76e4" />
 
 
  - Информация в базе данных о "мягком удалении":
 
-<img width="350" height="370" alt="image" src="https://github.com/user-attachments/assets/8c4d63c1-24b2-4a98-b042-fccb8e893d08" />
+<img width="500" height="370" alt="image" src="https://github.com/user-attachments/assets/8c4d63c1-24b2-4a98-b042-fccb8e893d08" />
 
  - Супер пользователя удалить нельзя:
 
-<img width="350" height="370" alt="image" src="https://github.com/user-attachments/assets/12546176-2e03-4e16-8f8a-3be63ad67c15" />
+<img width="500" height="370" alt="image" src="https://github.com/user-attachments/assets/12546176-2e03-4e16-8f8a-3be63ad67c15" />
 
 
 
